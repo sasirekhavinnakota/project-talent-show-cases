@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Talent Showcase</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f0ff;
+      color: #222;
+    }
+
+    header {
+      background-color: #6c3cc5;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero {
+      background-color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      margin-top: 15px;
+      background-color: #6c3cc5;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    section {
+      padding: 40px 10%;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: white;
+      width: 200px;
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px #ccc;
+    }
+
+    .details {
+      background-color: #e6dcff;
+      text-align: center;
+    }
+
+    form {
+      background-color: white;
+      max-width: 450px;
+      margin: auto;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px #ccc;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 15px;
+      border: 1px solid #bbb;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #6c3cc5;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #222;
+      color: white;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Campus Talent Showcase</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Step Up. Stand Out. Shine!</h2>
+    <p>Join our college Talent Showcase and share your talent.</p>
+    <a href="#register" class="btn">Register Now</a>
+  </section>
+
+  <section>
+    <h2>Talent Categories</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Singing</h3>
+        <p>Solo, duet, and group singing.</p>
+      </div>
+
+      <div class="card">
+        <h3>Dance</h3>
+        <p>Show your best dance moves.</p>
+      </div>
+
+      <div class="card">
+        <h3>Drama</h3>
+        <p>Perform skits and short plays.</p>
+      </div>
+
+      <div class="card">
+        <h3>Art</h3>
+        <p>Display drawings and paintings.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="details">
+    <h2>Event Details</h2>
+    <p><b>Date:</b> 20 December 2026</p>
+    <p><b>Time:</b> 10:00 AM onwards</p>
+    <p><b>Venue:</b> College Auditorium</p>
+  </section>
+
+  <section id="register">
+    <h2>Register Here</h2>
+
+    <form>
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter your name" required>
+
+      <label>Email</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Select Talent</label>
+      <select required>
+        <option value="">Choose a category</option>
+        <option>Singing</option>
+        <option>Dance</option>
+        <option>Drama</option>
+        <option>Art</option>
+      </select>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </section>
+
+  <footer>
+    Campus Talent Showcase — Make Your Talent Visible!
+  </footer>
+
+</body>
+</html>
